@@ -1,23 +1,37 @@
+
+import re
+
+
+def contains_keyword(text, keyword):
+    text = text.lower()
+    keyword = keyword.lower()
+
+    pattern = r"\b" + re.escape(keyword) + r"\b"
+    return re.search(pattern, text) is not None
+
+
 def is_out_of_scope(text):
     unrelated_keywords = ["joke", "recipe", "weather", "movie", "football"]
 
     for word in unrelated_keywords:
-        if word in text:
+        if contains_keyword(text, word):
             return True
 
     return False
+
 
 def recognize_intent(user_input):
     text = user_input.lower()
 
     # Greeting
-    if ("hello" in text.split() or "hi" in text.split()
+    if (contains_keyword(text, "hello")
+            or contains_keyword(text, "hi")
             or "good morning" in text
             or "good afternoon" in text):
         return "greeting"
 
     # Goodbye
-    elif "bye" in text or "goodbye" in text:
+    elif contains_keyword(text, "bye") or contains_keyword(text, "goodbye"):
         return "goodbye"
 
     # Two-factor authentication
@@ -25,38 +39,43 @@ def recognize_intent(user_input):
         return "two_factor_authentication"
 
     # Ransomware
-    elif "ransomware" in text:
+    elif contains_keyword(text, "ransomware"):
         return "ransomware"
 
-    elif "detect phishing" in text or "identify phishing" in text or "spot phishing" in text:
+    # Phishing detection
+    elif ("detect phishing" in text
+          or "identify phishing" in text
+          or "spot phishing" in text):
         return "phishing_detection"
 
-    # Phishing
-    elif "phishing" in text:
+    # Phishing definition
+    elif contains_keyword(text, "phishing"):
         return "phishing_definition"
 
     # Password security
-    elif "password" in text:
+    elif contains_keyword(text, "password"):
         return "password_security"
 
-    # Malware
-    elif "malware" in text:
+    # Malware definition
+    elif contains_keyword(text, "malware"):
         return "malware_definition"
 
     # Why explanation
-    elif "why" in text or "explain" in text:
+    elif contains_keyword(text, "why") or contains_keyword(text, "explain"):
         return "why_explanation"
 
     # URL safety
-    elif "url" in text or "link" in text or "website" in text:
+    elif (contains_keyword(text, "url")
+          or contains_keyword(text, "link")
+          or contains_keyword(text, "website")):
         return "url_safety"
 
     # Scam response
-    elif "scam" in text or "scammed" in text:
+    elif contains_keyword(text, "scam") or contains_keyword(text, "scammed"):
         return "scam_response"
 
     # Account protection
-    elif "account" in text:
+    elif contains_keyword(text, "account"):
         return "account_protection"
 
     # Data privacy
@@ -67,35 +86,9 @@ def recognize_intent(user_input):
     elif "social engineering" in text:
         return "social_engineering"
 
+    # Out-of-scope
     elif is_out_of_scope(text):
         return "out_of_scope"
 
     # Unknown intent
     return "unknown"
-
-
-# Test cases
-print(recognize_intent("Hello"))
-print(recognize_intent("Goodbye"))
-print(recognize_intent("What is phishing?"))
-print(recognize_intent("Good morning"))
-print(recognize_intent("How do I create a strong password?"))
-print(recognize_intent("What is two-factor authentication?"))
-print(recognize_intent("What is 2FA?"))
-print(recognize_intent("What is malware?"))
-print(recognize_intent("What is ransomware?"))
-print(recognize_intent("Is this URL safe?"))
-print(recognize_intent("Can I trust this link?"))
-print(recognize_intent("I think I got scammed"))
-print(recognize_intent("What should I do if I see a scam?"))
-print(recognize_intent("How can I protect my account?"))
-print(recognize_intent("How can I protect my personal data?"))
-print(recognize_intent("What is social engineering?"))
-print(recognize_intent("Why is this website unsafe?"))
-print(recognize_intent("Explain this rule"))
-print(recognize_intent("Good afternoon"))
-print(recognize_intent("How can I detect phishing?"))
-print(recognize_intent("How can I spot phishing?"))
-print(recognize_intent("Tell me a joke"))
-print(recognize_intent("Give me a recipe"))
-print(recognize_intent("asdfgh"))

@@ -1,0 +1,99 @@
+{
+    "phishing": {
+        "definition": "A cyberattack where attackers trick users into revealing sensitive information.",
+        "prevention": [
+            "Verify links before clicking.",
+            "Avoid suspicious emails and attachments.",
+            "Never share passwords or sensitive information."
+        ]
+    },
+    "password_security": {
+        "definition": "The practice of creating and maintaining strong passwords to protect accounts.",
+        "prevention": [
+            "Use long and unique passwords.",
+            "Avoid using personal information in passwords.",
+            "Use a password manager.",
+            "Enable two-factor authentication."
+        ]
+    },
+    "malware_definition": {
+        "definition": "Malware is malicious software designed to damage, disrupt, or gain unauthorized access to a computer system.",
+        "types": [
+            "Virus",
+            "Worm",
+            "Trojan",
+            "Ransomware",
+            "Spyware"
+        ],
+        "prevention": [
+            "Install software from trusted sources.",
+            "Keep operating systems and applications updated.",
+            "Use reputable antivirus software."
+        ]
+    },
+    "url_safety": {
+        "definition": "URL safety involves checking whether a website link is trustworthy before opening it.",
+        "warning_signs": [
+            "Misspelled domain names.",
+            "Unexpected shortened links.",
+            "Suspicious pop-ups.",
+            "Requests for sensitive information."
+        ],
+        "prevention": [
+            "Inspect the URL before clicking.",
+            "Use HTTPS websites.",
+            "Avoid links from unknown senders.",
+            "Verify suspicious URLs through trusted sources."
+        ]
+    },
+    "scam_response": {
+        "definition": "A scam is a deceptive activity intended to steal money, personal information, or account access.",
+        "actions": [
+            "Stop communicating with the suspected scammer.",
+            "Do not send money or share sensitive information.",
+            "Block and report the suspicious account.",
+            "Contact your bank immediately if financial information was shared.",
+            "Change compromised passwords.",
+            "Report cybercrime to the appropriate authorities."
+        ]
+    },
+    "data_privacy": {
+        "definition": "Data privacy is the protection of personal information from unauthorized access, use, or disclosure.",
+        "prevention": [
+            "Share only necessary personal information.",
+            "Review application privacy settings.",
+            "Avoid sharing sensitive data on public platforms.",
+            "Use secure websites.",
+            "Check app permissions regularly."
+        ]
+    },
+    "social_engineering": {
+        "definition": "Social engineering is the manipulation of people into revealing confidential information or performing unsafe actions.",
+        "techniques": [
+            "Phishing",
+            "Pretexting",
+            "Baiting",
+            "Impersonation"
+        ],
+        "prevention": [
+            "Verify the identity of the person contacting you.",
+            "Do not act on urgent suspicious requests.",
+            "Never share confidential information without verification.",
+            "Report suspicious communications."
+        ]
+    },
+    "two_factor_authentication": {
+        "definition": "Two-factor authentication (2FA) is a security method that requires two different forms of verification to access an account.",
+        "methods": [
+            "Password",
+            "Authenticator application",
+            "One-time verification code",
+            "Security key"
+        ],
+        "benefits": [
+            "Adds an extra layer of account security.",
+            "Reduces the risk of unauthorized access.",
+            "Protects accounts even if a password is compromised."
+        ]
+    }
+}

@@ -1,0 +1,2 @@
+TRUSTED_SENDERS = {
+}

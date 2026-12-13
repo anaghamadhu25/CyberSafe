@@ -428,8 +428,7 @@ vectorizer = TfidfVectorizer(
 
 FAQ_VECTORS = vectorizer.fit_transform(FAQ_CORPUS)
 
-SIMILARITY_THRESHOLD = 0.2
-
+SIMILARITY_THRESHOLD = 0.25
 
 def get_faq_response(user_input):
 

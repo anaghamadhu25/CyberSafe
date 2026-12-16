@@ -1,121 +1,120 @@
 # CYBERSAFE AI
-## Rule-Based Cybersecurity Awareness Chatbot Using Knowledge Representation and Inference Engine
+## Offline Rule-Based Cybersecurity Awareness Chatbot Using Knowledge Representation and Inference
 
 ### 1. Project Overview
-CyberSafe AI is a rule-based cybersecurity awareness chatbot designed to help users understand common cybersecurity threats and identify potential phishing emails. It uses intent recognition, a structured knowledge base, and an inference engine to generate relevant responses and explain its conclusions.
+
+CYBERSAFE AI is a rule-based cybersecurity awareness chatbot designed to help users understand common cybersecurity threats, recognize potential phishing attempts, and learn safe online practices.
+
+The chatbot uses intent recognition, a structured cybersecurity knowledge base, and a logical inference engine to process user queries and generate relevant responses.
+
+It operates without external AI APIs or cloud-based language models. Its responses are based on predefined cybersecurity knowledge, facts, and logical rules.
 
 ### 2. Objectives
+
 - Provide information about common cybersecurity threats.
 - Recognize user queries using keyword-based intent recognition.
-- Retrieve relevant information from a cybersecurity knowledge base.
+- Retrieve relevant information from a structured cybersecurity knowledge base.
 - Identify potential phishing indicators in emails.
-- Apply logical rules using forward chaining.
-- Explain conclusions using rule tracing.
+- Apply forward and backward chaining to derive logical conclusions.
+- Implement unification for matching facts and rules.
+- Explain conclusions through rule tracing.
+- Provide an interactive chatbot interface.
 
 ### 3. Key Features
+
 - **Intent Recognition:** Identifies user queries related to cybersecurity topics.
-- **Knowledge Retrieval:** Retrieves relevant information from the knowledge base.
-- **Dialogue Management:** Asks follow-up questions to collect phishing-related information.
+- **Knowledge Retrieval:** Retrieves relevant information from the cybersecurity knowledge base.
+- **Dialogue Management:** Handles conversations and asks follow-up questions where required.
 - **Email Analysis:** Examines email content and sender information for configured phishing indicators.
-- **Forward Chaining:** Applies inference rules to derive conclusions from known facts.
-- **Rule Tracing:** Explains which rule was applied to reach a conclusion.
+- **Knowledge Representation:** Uses facts and IF-THEN rules to represent cybersecurity knowledge.
+- **Forward Chaining:** Derives conclusions from available facts by applying inference rules.
+- **Backward Chaining:** Determines whether a goal can be established by working backwards through rules and facts.
+- **Unification:** Matches logical expressions by finding suitable substitutions for variables.
+- **Rule Tracing:** Explains the rules applied during the inference process.
 - **FAQ Support:** Provides predefined answers to frequently asked cybersecurity questions.
+- **Interactive Web Interface:** Provides a Streamlit-based interface for interacting with CYBERSAFE AI.
 
 ### 4. Technologies Used
-- Programming Language: Python
-- Testing Framework: Pytest
-- Knowledge Representation: Facts and IF-THEN rules
-- Inference Technique: Forward Chaining
-- Development Environment: Visual Studio Code
+
+- **Programming Language:** Python
+- **User Interface:** Streamlit
+- **Testing Framework:** Pytest
+- **Knowledge Representation:** Facts and IF-THEN rules
+- **Inference Techniques:** Forward Chaining and Backward Chaining
+- **Development Environment:** Visual Studio Code
+- **Version Control:** Git and GitHub
 
 ### 5. Project Structure
+
 ```text
 CyberSafe/
-│
 ├── phase2/
+│   ├── app.py
 │   ├── chatbot/
-│   │   ├── dialogue_manager.py
-│   │   ├── email_analyzer.py
-│   │   ├── intent_recognition.py
-│   │   ├── intents.md
-│   │   └── response_handler.py
-│   │
 │   ├── engine/
-│   │   ├── backward_chaining.py
-│   │   ├── chatbot_engine.py
-│   │   ├── forward_chaining.py
-│   │   ├── knowledge_retrieval.py
-│   │   ├── response_generator.py
-│   │   ├── rule_tracing.py
-│   │   └── unification.py
-│   │
 │   ├── knowledge_base/
-│   │   ├── facts.py
-│   │   ├── faq.py
-│   │   ├── knowledge_base.json
-│   │   ├── knowledge_loader.py
-│   │   ├── rules.py
-│   │   └── trusted_senders.py
-│   │
+│   ├── tests/
 │   ├── report/
-│   └── tests/
-│
-└── README.md
+├── README.md
 ```
 
 ### 6. Installation and Execution
 
-**Prerequisites:** Python 3.12 or a compatible Python version and pip.
+**Prerequisites:**
+- Python 3.10 or a compatible Python version
+- pip
 
-Clone the repository:
+**Step 1: Clone the repository**
 
 ```bash
 git clone https://github.com/anaghamadhu25/CyberSafe.git
 cd CyberSafe
 ```
 
-Install the testing dependency:
+**Step 2: Install dependencies**
 
 ```bash
-py -m pip install pytest
+py -m pip install streamlit pytest
 ```
 
-Run the chatbot:
+**Step 3: Run the chatbot**
 
 ```bash
-py -m phase2.chatbot.response_handler
+streamlit run phase2/app.py
 ```
 
-Run the test suite:
+The application will open in your default browser. If it does not open automatically, use the local URL displayed in the terminal.
+
+### 7. Testing
+
+The project uses Pytest to verify the functionality of its individual modules.
+
+Run the test suite using:
 
 ```bash
 py -m pytest phase2/tests -v
 ```
 
-### 7. Testing
-
-The project uses Pytest to verify the functionality of its modules through automated test cases.
-
-The current test suite contains **50 test cases** covering:
+The test suite covers:
 
 - Chatbot engine functionality
-- Dialogue management
 - Intent recognition
 - Knowledge retrieval
+- Dialogue management
+- Email analysis
 - Response generation
-- Email analysis and phishing indicator detection
 - Forward chaining
 - Rule tracing
+- Unification and backward chaining
 
-**Latest test result:** All 50 test cases passed successfully.
+### 8. Offline Functionality
 
-### 8. Team Contributions
-The project is developed collaboratively by:
-
-- Adithi Puranik K
-- Anagha Madhu
+CYBERSAFE AI uses a locally stored knowledge base and rule-based reasoning mechanisms. It does not require an external AI API or an internet connection to process chatbot queries once the required dependencies are installed.
 
 ### 9. Conclusion
-CyberSafe AI demonstrates how knowledge representation and rule-based inference can be used to build a cybersecurity awareness chatbot. It combines intent recognition, knowledge retrieval, dialogue management, email analysis, and logical reasoning to provide understandable cybersecurity guidance.
+
+CYBERSAFE AI demonstrates how knowledge representation and logical inference can be used to develop an offline cybersecurity awareness chatbot.
+
+By combining intent recognition, knowledge retrieval, dialogue management, and rule-based reasoning, the system provides users with cybersecurity information and explainable conclusions.
 
 **Note:** Phishing detection is based on configured indicators and rules. A negative result does not guarantee that an email is safe.

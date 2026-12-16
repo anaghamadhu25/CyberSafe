@@ -76,4 +76,4 @@ Notes
 - Each test must use an isolated fact set. Facts from another test, or from the global FACTS list (which already contains facts satisfying R1 for email_01), must not affect the result.
 - Test entities such as email_04, pw_02, and app_01 are synthetic. They do not need to exist in the initial FACTS list.
 - Negative tests check whether a conclusion can be proved from the available facts. Missing evidence does not establish that something is safe.
-- These test cases will be executed after implementing the inference engine.
+The inference engine has been implemented, and automated tests have been added to verify forward chaining and rule tracing. The test scenarios documented above serve as a reference for validating rule behaviour using isolated fact sets.

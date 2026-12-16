@@ -1,5 +1,9 @@
 # CYBERSAFE - Rule Planning
 
+## Overview
+
+The knowledge base contains 20 individual logical rules organized into 16 numbered rule groups. Alternative rules with the same conclusion are represented separately.
+
 ## Rule R1
 Category: Phishing
 

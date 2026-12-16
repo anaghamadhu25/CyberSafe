@@ -93,16 +93,21 @@ py -m pytest phase2/tests -v
 ```
 
 ### 7. Testing
-The project uses Pytest to verify the functionality of its modules.
 
-The current test suite contains 34 test cases covering:
-- Chatbot engine
-- Intent recognition
+The project uses Pytest to verify the functionality of its modules through automated test cases.
+
+The current test suite contains **50 test cases** covering:
+
+- Chatbot engine functionality
 - Dialogue management
+- Intent recognition
 - Knowledge retrieval
 - Response generation
+- Email analysis and phishing indicator detection
+- Forward chaining
+- Rule tracing
 
-**Latest test result:** 34 tests passed.
+**Latest test result:** All 50 test cases passed successfully.
 
 ### 8. Team Contributions
 The project is developed collaboratively by:

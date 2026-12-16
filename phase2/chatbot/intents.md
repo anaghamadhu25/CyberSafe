@@ -1,9 +1,13 @@
-# CyberGuard AI - Intent Recognition
+
+# CyberSafe AI - Intent Recognition
 
 ## Purpose
-Identify the user's intent using keywords and regular expressions.
+
+The intent recognition module identifies the user's intention based on the keywords and phrases present in the input message. It helps the chatbot understand the user's query and provide an appropriate response.
 
 ## Supported Intents
+
+The chatbot currently supports the following 16 intents:
 
 1. greeting
 2. phishing_definition
@@ -23,11 +27,25 @@ Identify the user's intent using keywords and regular expressions.
 16. unknown
 
 ## Recognition Method
-Keyword matching and regular expressions.
+
+The system uses rule-based keyword matching and regular expressions.
+
+- Converts user input to lowercase.
+- Checks for predefined keywords and phrases.
+- Uses regular expressions to identify complete keyword matches.
+- Assigns an intent based on the matching conditions.
+- Returns "unknown" when no supported intent is identified.
+
+## Out-of-Scope Query Handling
+
+The chatbot identifies certain unrelated queries, such as requests about jokes, recipes, weather, movies and football, and classifies them as out_of_scope.
 
 ## Dialogue Management
+
+The dialogue manager works with intent recognition to:
+
 - Handle greetings and goodbyes.
 - Handle unclear queries.
 - Ask follow-up questions when required.
-- Maintain conversation context.
-- Explain answers when the user asks "Why?"
+- Maintain conversation context during an active interaction.
+- Explain the reasoning behind phishing detection results.

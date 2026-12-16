@@ -35,7 +35,9 @@ def recognize_intent(user_input):
         return "goodbye"
 
     # Two-factor authentication
-    elif "two-factor" in text or "2fa" in text or "two factor" in text:
+    elif ("two-factor" in text
+          or "2fa" in text
+          or "two factor" in text):
         return "two_factor_authentication"
 
     # Ransomware
@@ -71,11 +73,13 @@ def recognize_intent(user_input):
         return "url_safety"
 
     # Scam response
-    elif contains_keyword(text, "scam") or contains_keyword(text, "scammed"):
+    elif (contains_keyword(text, "scam")
+          or contains_keyword(text, "scammed")):
         return "scam_response"
 
     # Account protection
-    elif contains_keyword(text, "account"):
+    elif (contains_keyword(text, "account")
+          or contains_keyword(text, "accounts")):
         return "account_protection"
 
     # Data privacy

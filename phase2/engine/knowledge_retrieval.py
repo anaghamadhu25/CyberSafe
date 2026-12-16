@@ -1,3 +1,4 @@
+
 from phase2.knowledge_base.knowledge_loader import load_knowledge_base
 
 
@@ -21,6 +22,8 @@ INTENT_TO_TOPIC = {
     "social_engineering": "social_engineering",
 
     "two_factor_authentication": "two_factor_authentication",
+
+    "account_protection": "account_protection",
 }
 
 
@@ -42,7 +45,7 @@ def retrieve_knowledge(intent):
 if __name__ == "__main__":
     print("CyberSafe AI - Knowledge Retrieval Test")
 
-    test_intent = "phishing_definition"
+    test_intent = "account_protection"
 
     result = retrieve_knowledge(test_intent)
 
